@@ -5,7 +5,7 @@ metadata:
     name: roboshop-dev
     region: us-east-1
 managedNodeGroups:
-  - name: roboshop-dev
+  - name: roboshop-dev1
     instanceTypes: ["m5.large", "c3.large","c4.large","c5.large"]
     desiredCapacity: 3 #  by default this value is 3
     spot: true
